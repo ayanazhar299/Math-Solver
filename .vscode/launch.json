@@ -1,0 +1,53 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Quadratic (example)",
+      "type": "python",
+      "request": "launch",
+      "module": "math_solver",
+      "args": ["quadratic", "--a", "1", "--b", "-3", "--c", "2"],
+      "justMyCode": true
+    },
+    {
+      "name": "Probability: nCr",
+      "type": "python",
+      "request": "launch",
+      "module": "math_solver",
+      "args": ["prob", "ncr", "-n", "5", "-r", "2"],
+      "justMyCode": true
+    },
+    {
+      "name": "Probability: Binomial PMF",
+      "type": "python",
+      "request": "launch",
+      "module": "math_solver",
+      "args": ["prob", "binom", "-n", "10", "-k", "3", "-p", "0.4"],
+      "justMyCode": true
+    },
+    {
+      "name": "Probability: Binomial CDF",
+      "type": "python",
+      "request": "launch",
+      "module": "math_solver",
+      "args": ["prob", "binom", "-n", "10", "-k", "3", "-p", "0.4", "--cdf"],
+      "justMyCode": true
+    },
+    {
+      "name": "Statistics (inline data)",
+      "type": "python",
+      "request": "launch",
+      "module": "math_solver",
+      "args": ["stats", "--data", "1", "2", "2", "3", "4", "5"],
+      "justMyCode": true
+    },
+    {
+      "name": "Statistics (from file)",
+      "type": "python",
+      "request": "launch",
+      "module": "math_solver",
+      "args": ["stats", "--from-file", "data.txt"],
+      "justMyCode": true
+    }
+  ]
+}
